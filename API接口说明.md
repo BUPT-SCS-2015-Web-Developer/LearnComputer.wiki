@@ -54,7 +54,7 @@
 
 ```
 {
-    "result":"succeeded,failed"
+    "result":"succeeded"
 }
 ```
 
