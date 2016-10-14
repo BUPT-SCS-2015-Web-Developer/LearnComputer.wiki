@@ -75,8 +75,10 @@
 
 ```
 {
-    "title":"",
-    "time":""
+    "result":"succeeded",
+    "media":[
+        {"MediaID":"","title":"","time":""}
+    ]
 }
 ```
 
@@ -84,7 +86,8 @@
 
 ```
 {
-    "Media":[
+    "result":"succeeded",
+    "media":[
         {"MediaID":"", "title":"", "time":""}
     ]
 }
