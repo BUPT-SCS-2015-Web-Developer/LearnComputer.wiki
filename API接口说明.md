@@ -42,7 +42,7 @@
 
 ```
 {
-    "result":"succeeded,failed"
+    "result":"succeeded,failed,newuser"
 }
 ```
 
