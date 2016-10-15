@@ -43,7 +43,8 @@
 ```
 {
     "result":"succeeded,failed,newuser",
-    "displayname":""
+    "displayname":"",
+    "userID":""
 }
 ```
 
