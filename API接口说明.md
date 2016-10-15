@@ -53,13 +53,12 @@
 
 # 获取学习进度
 
-`API/getTime.php` 用于获取学习时间，用get方式接受内容,post方式提交时间
+`API/getTime.php` 用于获取学习时间，用get方式接受内容
 
 ```
 {
     "UserID":"",
     "MediaID":"",
-    "time":"mm",
     "ClassType":"word,excel,powerpoint,photoshop"
 }
 ```
@@ -94,6 +93,22 @@
 }
 ```
 
+post方式提交时间
+
+```
+{
+    "time":"mm"
+}
+```
+
+返回内容
+
+```
+{
+    "result":"succeeded,forbidden"
+}
+```
+
 # 最近学习内容
 
 `API/recent.php`用于获取最近一次学习的内容，用GET方式接收内容
@@ -101,6 +116,19 @@
 ```
 {
     "UserID":""
+}
+```
+
+
+返回内容
+
+```
+{
+    "LastWordID":"",
+    "LastExcelID":"",
+    "LastPowerpointID":"",
+    "LastPhotoshopID":"",
+    "LastID":""
 }
 ```
 
@@ -113,16 +141,14 @@
     "MediaID":""
 }
 ```
+
 返回内容
 
 ```
 {
-    "LastWordID":"",
-    "LastExcelID":"",
-    "LastPowerpointID":"",
-    "LastPhotoshopID":"",
-    "LastID":""
+      "result":"succeeded,forbidden"
 }
+
 ```
 
 
