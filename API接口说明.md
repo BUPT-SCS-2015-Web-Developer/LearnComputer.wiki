@@ -6,21 +6,13 @@
 
 ```
 {
-    "displayname":"",
-    "pwd":"",
-    "type":"user,admin"   
+    "displayname":""
 }
 ```
 
-在用户输入完用户名后应当发送用户名，返回如下结果，判断用户名是否可用
+在用户输入完用户名后应当发送用户名，返回如下结果
 
-```
-{
-    "result":"available,unavailable"
-}
-```
 
-如果发送完整注册信息，则返回如下结果
 ```
 {
     "result":"succeeded,failed"
@@ -33,8 +25,7 @@
 
 ```
 {
-    "displayname":"",
-    "pwd":""
+    "displayname":""
 }
 ```
 
@@ -42,7 +33,7 @@
 
 ```
 {
-    "result":"succeeded,failed,newuser",
+    "result":"succeeded,failed",
     "displayname":"",
     "userID":""
 }
