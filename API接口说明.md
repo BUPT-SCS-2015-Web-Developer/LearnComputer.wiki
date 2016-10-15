@@ -101,3 +101,27 @@
     "result":"forbidden"
 }
 ```
+
+# 最近学习内容
+
+`API/recent.php`用于获取最近一次学习的内容，用GET方式接收内容
+
+```
+{
+    "UserID":""
+}
+```
+
+返回内容
+
+```
+{
+    "LastWordID":"",
+    "LastExcelID":"",
+    "LastPowerpointID":"",
+    "LastPhotoshopID":"",
+    "LastID":""
+}
+```
+
+
