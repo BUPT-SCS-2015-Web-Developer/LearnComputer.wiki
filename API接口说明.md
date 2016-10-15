@@ -35,7 +35,7 @@
 {
     "result":"succeeded,failed",
     "displayname":"",
-    "userID":""
+    "UserID":""
 }
 ```
 
