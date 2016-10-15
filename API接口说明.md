@@ -97,6 +97,8 @@ post方式提交时间
 
 ```
 {
+    "UserID":"",
+    "MedieID":"",
     "time":"mm"
 }
 ```
