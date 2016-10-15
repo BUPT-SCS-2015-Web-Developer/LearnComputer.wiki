@@ -42,7 +42,8 @@
 
 ```
 {
-    "result":"succeeded,failed,newuser"
+    "result":"succeeded,failed,newuser",
+    "displayname":""
 }
 ```
 
